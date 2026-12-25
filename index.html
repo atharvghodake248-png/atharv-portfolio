@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atharv Mangesh Ghodake | Software Engineer, Data & AI/ML Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Atharv Mangesh Ghodake — B.Tech Computer Engineering student at VIT Pune (CGPA 9.03) specializing in Software Engineering, Data Analytics, Data Engineering, and AI/ML."
+    />
+    <meta
+      name="keywords"
+      content="Atharv Mangesh Ghodake, Software Engineer, Data Analyst, Data Engineer, AI ML Developer, VIT Pune, Portfolio, React, Python, PyTorch, FastAPI"
+    />
+    <meta name="author" content="Atharv Mangesh Ghodake" />
+    <meta name="theme-color" content="#06070a" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Atharv Mangesh Ghodake | Software Engineer & AI/ML Developer" />
+    <meta
+      property="og:description"
+      content="Building intelligent software solutions, data-driven applications, and AI-powered products."
+    />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent theme flash; defaults to dark -->
+    <script>
+      (function () {
+        try {
+          const saved = localStorage.getItem('atharv-theme');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (_) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-obsidian dark:text-slate-100 antialiased selection:bg-electric/30 selection:text-cyan-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
